@@ -1,0 +1,90 @@
+.klarapass-eu-omnibus-note {
+	margin: 0.35rem 0 0.85rem;
+	font-size: 0.85rem;
+	line-height: 1.45;
+	color: #475569;
+}
+
+.klarapass-eu-gpsr-box {
+	margin: 1.15rem 0;
+	border: 1px solid #e2e8f0;
+	border-radius: 10px;
+	background: #f8fafc;
+	color: #0f172a;
+	font-size: 0.875rem;
+	line-height: 1.5;
+}
+
+.klarapass-eu-gpsr-summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem;
+	padding: 0.75rem 1rem;
+	font-weight: 600;
+	cursor: pointer;
+	list-style: none;
+}
+
+.klarapass-eu-gpsr-summary::-webkit-details-marker {
+	display: none;
+}
+
+.klarapass-eu-badge {
+	display: inline-block;
+	padding: 0.15rem 0.5rem;
+	border-radius: 9999px;
+	background: #ecfdf5;
+	border: 1px solid #a7f3d0;
+	color: #047857;
+	font-size: 0.72rem;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.klarapass-eu-gpsr-body {
+	padding: 0.85rem 1rem 1rem;
+	border-top: 1px solid #e2e8f0;
+	background: #ffffff;
+	border-radius: 0 0 10px 10px;
+}
+
+.klarapass-eu-row {
+	margin-bottom: 0.65rem;
+}
+
+.klarapass-eu-row:last-child {
+	margin-bottom: 0;
+}
+
+.klarapass-eu-sub {
+	margin-top: 0.15rem;
+	color: #475569;
+	font-size: 0.82rem;
+}
+
+.klarapass-eu-actions {
+	margin-top: 0.85rem;
+}
+
+.klarapass-eu-passport-btn {
+	display: inline-block;
+	padding: 0.5rem 0.9rem;
+	border-radius: 8px;
+	background: #0b192c;
+	color: #ffffff;
+	font-size: 0.82rem;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.klarapass-eu-passport-btn:hover {
+	opacity: 0.9;
+	color: #ffffff;
+}
+
+.klarapass-eu-withdraw {
+	margin-top: 0.75rem;
+	padding-top: 0.6rem;
+	border-top: 1px dashed #e2e8f0;
+}
